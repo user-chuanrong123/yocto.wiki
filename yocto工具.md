@@ -29,8 +29,19 @@
       sudo apt install make python3-pip
       sudo pip3 install sphinx sphinx_rtd_theme pyyaml
 
-第三步：安装“构建映像系统所需的包”
+第五步：安装“构建映像系统所需的包”
 
       sudo apt install gawk wget git diffstat unzip texinfo gcc build-essential chrpath socat cpio python3 python3-pip python3-pexpect xz-utils debianutils iputils-ping python3-git python3-jinja2 libegl1-mesa libsdl1.2-dev pylint3 xterm python3-subunit mesa-common-dev zstd liblz4-tool
 
-第四步：
+第六步：安装所需要的git, tar, Python, gcc版本
+
+      git 1.8.3.1 或更高版本      查看版本命令： git --version        
+      tar 1.28 或更高             查看版本命令： tar --version
+      Python 3.6.0 或更高版本     查看版本命令： python
+      gcc 5.0 或更高版本          查看版本命令： gcc -v
+
+第七步：BitBake介绍
+
+      BitBake 是一个通用的任务执行引擎， 在某些方面类似于 GNU Make。
+      BitBake 根据提供的元数据执行任务。元数据存储在配方文件( .bb) 和追加文件 ( .bbappend) 、配置文件 ( .conf) 和底层包含 ( .inc) 文件以及类 ( .bbclass) 文件中。
+      BitBake 有一个 fetcher 库， fetcher 这个库可以从不同的网站去获取源代码
