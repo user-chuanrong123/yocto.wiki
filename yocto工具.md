@@ -45,3 +45,6 @@
       BitBake 是一个通用的任务执行引擎， 在某些方面类似于 GNU Make。
       BitBake 根据提供的元数据执行任务。元数据存储在配方文件( .bb) 和追加文件 ( .bbappend) 、配置文件 ( .conf) 和底层包含 ( .inc) 文件以及类 ( .bbclass) 文件中。
       BitBake 有一个 fetcher 库， fetcher 这个库可以从不同的网站去获取源代码
+
+      OpenEmbedded 叫做元数据集，主要用来构建和维护Linux发行版。 BitBake根据这个元数据集去执行任务， 所以BitBake也叫做任务执行器， 最初BitBake是OpenEmbedded的一部分，后来OpenEmbedded团队为了方便把他们分开。
+      当然，BitBake还有许多其他的功能，这里不作多介绍，请查看官方文档：https://docs.yoctoproject.org/bitbake/bitbake-user-manual/bitbake-user-manual-intro.html#introduction
