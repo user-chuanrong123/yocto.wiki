@@ -49,6 +49,6 @@
       OpenEmbedded 叫做元数据集，主要用来构建和维护Linux发行版。 BitBake根据这个元数据集去执行任务， 所以BitBake也叫做任务执行器， 最初BitBake是OpenEmbedded的一部分，后来OpenEmbedded团队为了方便把他们分开。
       当然，BitBake还有许多其他的功能，这里不作多介绍，请查看官方文档：https://docs.yoctoproject.org/bitbake/bitbake-user-manual/bitbake-user-manual-intro.html#introduction
 
-第八步：执行poky目录下的oe-init-build-env文件，使bitbake生效
+第八步：加载程序所需环境，执行poky目录下的oe-init-build-env文件，使bitbake生效
 
       sudo source oe-init-build-env
