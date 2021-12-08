@@ -1,4 +1,4 @@
-**第一步：检查系统版本，目前yocto支持以下版本：**
+第一步：检查系统版本，目前yocto支持以下版本：
 
       Ubuntu 16.04 (LTS)
       Ubuntu 18.04 (LTS)
@@ -17,6 +17,17 @@
 第二步：下载poky
 
       git clone git clone -b honister git://git.yoctoproject.org/poky.git
+
+第三步：在软件源中添加源
+
+      sudo vim /etc/apt/source.list  编辑source.list文件
+            添加deb http://cz.archive.ubuntu.com/ubuntu lucid main到source.list
+      sudo apt-get update  更新源
+
+第四步：如果你需要构建 Yocto 项目文档手册，则需要安装的包
+
+      sudo apt install make python3-pip
+      sudo pip3 install sphinx sphinx_rtd_theme pyyaml
 
 第三步：安装“构建映像系统所需的包”
 
