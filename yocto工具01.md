@@ -51,4 +51,5 @@
 
 第八步：加载程序所需环境，执行poky目录下的oe-init-build-env文件，使bitbake生效，并创建build目录
 
+      cd poky      
       sudo source oe-init-build-env
