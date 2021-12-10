@@ -16,7 +16,7 @@
 
 第二步：下载poky
 
-      git clone git clone -b honister git://git.yoctoproject.org/poky.git
+      git clone git://git.yoctoproject.org/poky.git
 
 第三步：在软件源中添加源
 
