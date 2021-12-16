@@ -9,3 +9,5 @@ https://www.linuxtut.com/en/cbae3a2da083d42421c1/
 https://www.youtube.com/watch?v=MZNly2Z14mA
 
 https://www.upswift.io/post/yocto-for-raspberry-pi-ready-image-and-guidelines
+
+https://www.findbestopensource.com/product/agherzan-meta-raspberrypi
