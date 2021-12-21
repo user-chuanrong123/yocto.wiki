@@ -27,6 +27,34 @@
 
       bitbake-layers add-layer meta-raspberrypi/
 
-第八步：在poky目录下克隆
+第八步：在poky目录下克隆OE
 
       git clone git://git.openembedded.org/meta-openembedded
+
+第九步：添加OE中的层
+
+      cd ~/yocto/poky/rpi-build
+      bitbake-layers add-layer ../meta-openembedded/meta-oe/
+      bitbake-layers add-layer ../meta-openembedded/meta-python/
+      bitbake-layers add-layer ../meta-openembedded/meta-multimedia/
+      bitbake-layers add-layer ../meta-openembedded/meta-networking/
+
+第十步：在rpi-build目录下指定机器名称及编译时使用的线程数量
+
+      vim /conf/local.conf
+      MACHINE ?= "raspberrypi4-64"
+      BB_NUMBER_THREADS = "4"
+      
+第十一步：编译映像系统
+ 
+      cd rpi-build
+      bitbake core-image-base
+
+
+
+
+
+
+
+
+
