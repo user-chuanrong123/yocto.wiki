@@ -11,8 +11,11 @@
 ### 3、配置/etc/profile文件
  
   JAVA_HOME=/usr/local/java/jdk1.8.0_202
+
   PATH=$JAVA_HOME/bin:$PATH
+
   CLASSPATH=.:$JAVA_HOME/jre/lib/ext:$JAVA_HOME/lib/tools.jar
+
   export PATH JAVA_HOME CLASSPATH
 
 ### 4、使配置立即生效
