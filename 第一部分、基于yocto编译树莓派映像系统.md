@@ -23,9 +23,9 @@
 
       source oe-init-build-env rpi-build
 
-第七步：在poky目录增加树莓派层
+第七步：在rpi-build目录增加树莓派层
 
-      bitbake-layers add-layer meta-raspberrypi/
+      bitbake-layers add-layer ../meta-raspberrypi/
 
 第八步：在poky目录下克隆OE
 
