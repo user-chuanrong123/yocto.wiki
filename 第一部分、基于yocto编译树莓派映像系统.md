@@ -4,7 +4,7 @@
 
 第二步：安装yocto项目所需软件包
 
-      sudo apt install -y gawk wget git-core diffstat zstd unzip texinfo gcc-multilib build-essential chrpath socat cpio python python3 python3-pip python3-pexpect xz-utils debianutils iputils-ping libsdl1.2-dev xterm
+      sudo apt-get install  gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath socat cpio python python3 python3-pip python3-pexpect xz-utils debianutils iputils-ping python3-git python3-jinja2 libegl1-mesa libsdl1.2-dev pylint3 xterm
 
 第三步：创建yocto项目
 
