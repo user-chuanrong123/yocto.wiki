@@ -48,7 +48,7 @@
       MACHINE ?= "raspberrypi4-64"
 
       BB_NUMBER_THREADS = "4"
-      PARALLEL_MAKE = “-j 8”
+      PARALLEL_MAKE = "-j 8"
       
 第十一步：编译映像系统
  
