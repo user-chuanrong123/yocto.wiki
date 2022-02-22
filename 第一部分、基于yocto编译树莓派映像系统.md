@@ -15,12 +15,12 @@
 
 第四步：在yocto目录克隆poky
 
-      git clone git://git.yoctoproject.org/poky
+      git clone -b  honister git://git.yoctoproject.org/poky
 
 第五步：在poky目录克隆树莓派层
 
        cd poky
-       git clone git://git.yoctoproject.org/meta-raspberrypi
+       git clone -b  honister  git://git.yoctoproject.org/meta-raspberrypi
 
 第六步：在poky目录设置环境
 
@@ -32,7 +32,7 @@
 
 第八步：在poky目录下克隆OE
 
-      git clone git://git.openembedded.org/meta-openembedded
+      git clone -b  honister  git://git.openembedded.org/meta-openembedded
 
 第九步：添加OE中的层
 
@@ -47,7 +47,7 @@
       vim /conf/local.conf
       MACHINE ?= "raspberrypi4-64"
 
-      BB_NUMBER_THREADS = "4"
+      BB_NUMBER_THREADS = "8"
       PARALLEL_MAKE = "-j 8"
       
 第十一步：编译映像系统
