@@ -65,6 +65,10 @@
 
       切换分支
         git checkout 分支名
+
+第十三：yocto官网
+
+      https://git.yoctoproject.org/meta-raspberrypi/commit/?h=honister
       
 
 
