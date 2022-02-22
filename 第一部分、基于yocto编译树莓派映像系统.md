@@ -55,6 +55,17 @@
       cd rpi-build
       bitbake core-image-base
 
+第十二步： 分支
+
+      查看所有分支：
+        git branch -a
+
+      查看当前使用分支(结果列表中前面标*号的表示当前使用分支)       
+        git branch
+
+      切换分支
+        git checkout 分支名
+      
 
 
 
